@@ -1,1 +1,7 @@
 crossflow
+node_modules/
+frontend/dist/
+EndSem/build/
+MidSem/*.exe
+*.exe
+.DS_Store
